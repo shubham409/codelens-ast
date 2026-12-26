@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+node_modules/
+dist/
+.env
+*.db
+*.sqlite
+.pytest_cache/
+PROJECT_INTERVIEW_GUIDE.md
+
