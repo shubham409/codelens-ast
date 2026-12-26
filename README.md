@@ -8,13 +8,22 @@ Works **100% locally out of the box** (no API key required) using deterministic 
 
 ## Screenshots
 
-### Ask Codebase (Agent Tool Trace & Verified `file:line` Citations)
+### 1. Ask Codebase (Agent Tool Trace & Verified `file:line` Citations)
 ![Ask Codebase](docs/screenshots/ask-codebase.png)
 
-### Interactive Code Graph Explorer (`exact` vs. `inferred` edges)
+### 2. Live Code Drawer (Click Any Citation Pill to Verify Lines on Disk)
+![Live Code Drawer](docs/screenshots/code-drawer.png)
+
+### 3. Interactive Code Graph Explorer (`exact` vs. `inferred` edges)
 ![Code Graph](docs/screenshots/code-graph.png)
 
-### Benchmark Lab (Naive vs. AST Hybrid vs. AST + Code Graph)
+### 4. AST vs. Naive Chunk Comparison (`tree-sitter` vs. 500-char Splits)
+![AST vs Naive](docs/screenshots/ast-vs-naive.png)
+
+### 5. PR / Diff Blast-Radius Reviewer (1-hop/2-hop Callers & Risk Checks)
+![PR / Diff Review](docs/screenshots/pr-review.png)
+
+### 6. Benchmark Lab (Naive vs. AST Hybrid vs. AST + Code Graph)
 ![Benchmark Lab](docs/screenshots/benchmark-lab.png)
 
 ---

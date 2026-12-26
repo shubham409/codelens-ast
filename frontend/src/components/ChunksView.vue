@@ -63,7 +63,7 @@ watch(selectedFile, loadChunks)
       <!-- AST Chunks -->
       <div class="stack">
         <div class="row" style="font-weight: 600; color: #6ee7b7">
-          <Layers :size="16" /> AST / Structure-Aware Chunks (`tree-sitter`)
+          <Layers :size="16" /> AST / Structure-Aware Chunks (<code>tree-sitter</code>)
         </div>
         <div v-for="s in data.ast_symbols" :key="s.id" class="card" style="padding: 12px; border-color: rgba(16, 185, 129, 0.25)">
           <div class="space-between" style="margin-bottom: 6px">
